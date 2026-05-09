@@ -1,0 +1,44 @@
+.GroupCardOnSectionTwoAbout{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 30px 0;
+}
+.headSectionTwoAbout{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.headSectionTwoAbout div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.headSectionTwoAbout div p{
+    color: blue;
+}
+.headSectionTwoAbout div button{
+    background-color: blue;
+    color: white;
+    border-radius: 30px;
+    padding: 15px 30px;
+}
+.headSectionThreeAbout {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: fit-content;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+@media (max-width:500px){
+    .headSectionTwoAbout {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .headSectionTwoAbout div button{
+        width: fit-content;
+    }
+}

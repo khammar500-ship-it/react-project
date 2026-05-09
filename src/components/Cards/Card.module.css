@@ -1,0 +1,24 @@
+.Card{
+    width: 22%;
+    transition: 0.3s;
+
+}
+
+.Card img{
+    width: 30px;
+    height: 30px;
+}
+.Card button{
+    padding: 10px 20px;
+    background-color: orangered;
+    border: none;
+    outline: none;
+    border-radius:20px ;
+    cursor: pointer;
+    width: fit-content;
+}
+.Card:hover{
+    transform: scale(1.05);
+    filter: brightness(1.1);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}

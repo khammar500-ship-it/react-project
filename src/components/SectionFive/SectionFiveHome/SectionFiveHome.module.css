@@ -1,0 +1,29 @@
+.HeadSectionFiveHome {
+    display: flex;
+    justify-content: space-between;
+}
+.HeadSectionFiveHome button{
+    width:65px;
+    height:65px;
+    padding: 10px;
+    border-radius:100% ;
+    border: none;
+}
+.SectionFiveHomeGropCard{
+    display: flex;
+    margin: 40px 0 40px 0;
+    justify-content: center;
+}
+@media (max-width : 1100px){
+     .SectionFiveHomeGropCard{
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+     }
+     
+}
+@media (max-width:670px){
+    .btnOnSectionFiveHome{
+        display: none;
+    }
+}

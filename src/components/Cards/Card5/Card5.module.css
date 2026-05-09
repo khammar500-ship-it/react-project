@@ -1,0 +1,42 @@
+.Card5{
+    width: 290px;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+}
+.imageCard5 img{
+    width: 100%;
+    height: 300.74px;
+}
+.div1Card5{
+    padding: 40px 20px;
+    background-color: #1e1e5a;
+    color: white;
+    position: relative;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.div1Card5::before {
+  content: "";
+  position: absolute;
+  top: -25px;
+  left: 0;
+  width: 100%;
+  height: 36px;
+  background: #1e1e5a;
+    transform: skewY(-4deg);
+  border-radius: 0 20px 0 0;
+}
+.div2Card5{
+    cursor: pointer;
+    background-color: blue;
+    padding: 10px;
+    border-radius: 50%;
+    color: white;
+    position: absolute;
+    z-index: 2;
+    top: 255px;
+    left: 240px;
+}

@@ -1,0 +1,23 @@
+.SectionOneAbout {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    align-items: center;
+}
+.SectionOneAbout h1{
+    white-space: nowrap;
+}
+@media(max-width:1100px){
+    .SectionOneAbout {
+        justify-content: space-around;
+    }
+    .SectionOneAbout1{
+        display: none;
+    }
+}
+@media(max-width:350px){
+    .SectionOneAbout h1{
+        font-size: 29px;
+    }
+}

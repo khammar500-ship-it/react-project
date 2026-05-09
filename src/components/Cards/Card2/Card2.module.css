@@ -1,0 +1,45 @@
+
+.Card2 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 10px;
+    border-radius: 10px;
+    background-color: white;
+    color: rgb(110, 96, 96);
+    transition: 1.2s;
+}
+.Card2 h3 {
+    white-space: nowrap;
+}
+.endCard2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.endCard2 div {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+
+}
+
+.endCard2 div div {
+    display: flex;
+    flex-direction: column;
+}
+.Card2:hover{
+    background-color: blue;
+}
+@media (max-width :850px){
+    .endCard2 .FaQ{
+        display: none;
+    }
+}
+@media (max-width :480px){
+    .Card2{
+        width: 90%;
+        margin: 0 auto;
+    }
+}

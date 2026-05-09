@@ -1,0 +1,240 @@
+.SectionHeaderHome {
+    width: 95%;
+    height: 650px;
+    background-color: blue;
+    margin: 0 auto;
+    margin-top: 40px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.DivLeft {
+    position: relative;
+    height: 100%;
+    padding-left: 20px;
+}
+
+.DivLeftTop {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: white;
+    margin-top: 35px;
+}
+
+.DivLeftTopDiv1 {
+    border: solid white;
+    padding: 10px 15px;
+    width: fit-content;
+    border-radius: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.div4p {
+    display: flex;
+    gap: 20px;
+
+}
+
+.btnSectionHeader {
+    padding: 10px 20px;
+    background-color: orangered;
+    color: white;
+    border-radius: 20px;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    width: fit-content;
+    margin-top: 30px;
+}
+
+
+
+.div4p div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+
+
+.DivLeftButtom {
+    display: flex;
+    gap: 10px;
+    background-color: rgba(210, 210, 212, 0.5);
+    width: fit-content;
+    padding: 10px 5px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    position: absolute;
+    bottom: 0px;
+
+}
+
+.DivLeftButtom div div {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.DivLeftTop h1 {
+    width: 60%;
+    margin: 20px 0;
+}
+
+.DivLeftButtomEmpty {
+    width: 1px;
+    height: 100px;
+    background-color: white;
+}
+
+
+.bgimg {
+    width: 30%;
+    height: 100%;
+    background-image: url("../../image/heroShape1_1.webp");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: bottom;
+    position: relative;
+}
+
+.bgimg img {
+    width: 300px;
+    height: fit-content;
+    position: absolute;
+    bottom: 0;
+    left: -100px;
+
+}
+
+.bgimg div {
+    background-color: aqua;
+    padding: 10px;
+    border-radius: 20px;
+    color: white;
+}
+
+.DivRightPossitionTop {
+    position: absolute;
+    top: 270px;
+    left: -130px;
+}
+
+.DivRightPossitionBottom {
+    position: absolute;
+    top: 290px;
+    left: 130px;
+}
+
+.imgCircle {
+    position: relative;
+}
+
+.imgCircle div {
+    position: absolute;
+    left: 48%;
+    top: -53px;
+    background-color: white;
+    border-radius: 70px;
+}
+
+@media (max-width: 1050px) {
+
+    .SectionHeaderHome {
+        width: 100%;
+        height: 700px;
+    }
+
+    .imgCircle,
+    .DivRightPossitionTop,
+    .DivRightPossitionBottom {
+        display: none;
+    }
+
+    .DivLeftButtom {
+        flex-direction: column;
+        height: 200px;
+        gap: 0;
+        bottom: 00px;
+    }
+
+    .DivLeftButtomEmpty {
+        width: 100%;
+        height: 1px;
+        background-color: white;
+        margin-top: 20px;
+    }
+
+}
+
+@media (max-width: 950px) {
+    .SectionHeaderHome {
+        margin-top: 0;
+        border-radius: 0;
+    }
+
+    .SectionHeaderHome .bgimg {
+        background-image: none;
+    }
+
+    .bgimg img {
+        width: 250px;
+        margin-left: 0 auto;
+    }
+    .DivLeftTop h1 {
+    width: 90%;
+    margin: 20px 0;
+    }
+}
+
+@media (max-width: 721px) {
+    .SectionHeaderHome {
+        height: 1000px;
+        flex-direction: column-reverse;
+    }
+
+    .bgimg {
+        height: 30%;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .bgimg img {
+        height: 100%;
+        position: relative;
+        left: 0;
+    }
+
+    .DivLeftTop {
+        align-items: center;
+        text-align: center;
+    }
+    .DivLeftButtom{
+        left: 50%;
+        bottom: 0;
+        transform: translate(-50%,0);
+    }
+    .div4p div{
+        align-items: start;
+    }
+
+}
+
+@media(max-width:500px) {
+    .div4p {
+        flex-direction: column;
+    }
+
+    .SectionHeaderHome {
+        height: 1100px;
+    }
+}

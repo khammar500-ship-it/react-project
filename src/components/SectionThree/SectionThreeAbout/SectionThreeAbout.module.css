@@ -1,0 +1,77 @@
+.SectionThreeAbout {
+    margin-top: 40px;
+}
+.bodySectionThreeAbout {
+    margin-top: 30px;
+    background-color: rgb(0, 0, 119);
+    padding: 60px 0;
+}
+
+.DivbodySectionThreeAbout {
+    background-color: blue;
+    padding: 60px 0;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+    border-radius: 30px;
+
+}
+
+
+.LocationSectionThreeAbout {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.EmailOnSectionThreeAbout {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.phoneOnSectionThreeAbout {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.IconOnSectionThreeAbout {
+    width: 70px;
+    height: 70px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: blue;
+}
+
+.lineOnbodySectionThreeAbout {
+    width: 1px;
+    height: 150px;
+    background-color: rgba(188, 188, 188, 0.3);
+
+}
+.EndSectionFourHome h1{
+    margin: 4px;
+}
+@media(max-width:1200px){
+    .DivbodySectionThreeAbout div{
+        flex-direction: column;
+        text-align: center;
+    }
+    .DivbodySectionThreeAbout{
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+
+    }
+    .lineOnbodySectionThreeAbout{
+        width: 90%;
+        height: 1px;
+        
+    }
+}

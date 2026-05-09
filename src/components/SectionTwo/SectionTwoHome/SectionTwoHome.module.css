@@ -1,0 +1,45 @@
+.SectionTwoHome{
+    padding-top: 70px;
+    padding-bottom: 70px;
+    width: 100%;
+    background-color: rgb(9, 9, 111);
+    margin-bottom: 70px;
+}
+.SectionTwoHomeDivDiv{
+    color: white;
+    display: flex;
+    width: 50%;
+    gap: 20px;
+}
+.SectionTwoHomeDiv{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.SectionTwoHomeDivDiv div{
+    width: 50%;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 20px
+}
+@media (max-width: 950px) {
+    .SectionTwoHomeDiv{
+
+    flex-direction: column;
+
+}
+.SectionTwoHomeDivDiv{
+    width: 100%;
+}
+}
+@media (max-width: 500px){
+    .SectionTwoHomeDivDiv{
+        width: 100%;
+        flex-direction: column;
+    }
+    .SectionTwoHomeDivDiv div{
+width: 100%;
+    }
+}

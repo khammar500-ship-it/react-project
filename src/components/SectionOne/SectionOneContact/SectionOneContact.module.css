@@ -1,0 +1,130 @@
+.SectionOneContact {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    display: flex;
+}
+
+.bodyLeftSectionOneContact {
+    background-color: rgb(47, 47, 230);
+    padding: 30px;
+    border-radius: 20px 20px 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    color: white;
+    width: 100%;
+}
+
+.CollOnbodyLeftSectionOneContact,
+.MailOnbodyLeftSectionOneContact,
+.LocationOnbodyLeftSectionOneContact {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.CollOnbodyLeftSectionOneContact div,
+.MailOnbodyLeftSectionOneContact div,
+.LocationOnbodyLeftSectionOneContact div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.IconOnbodyLeftSectionOneContact {
+    width: 70px;
+    height: 70px;
+    border: dashed 2px;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.lineOnbodyLeftSectionOneContact {
+    width: 90%;
+    height: 1px;
+    background-color: rgba(209, 200, 200, 0.4);
+}
+
+.RightSectionOneContact {
+    width: 100%;
+    padding: 50px 0 0 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.FormOnContact {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.FormOnContact div {
+    width: 90%;
+}
+
+.InputFormOnContact {
+    display: flex;
+    gap: 30px;
+}
+
+.FormOnContact input {
+    padding: 10px;
+    width: 100%;
+    height: 50px;
+
+}
+
+.FormOnContact textarea {
+    padding: 10px;
+    width: 100%;
+    height: 200px;
+
+
+}
+
+.FormOnContact button {
+    width: 150px;
+    height: 70px;
+    border-radius: 30px;
+    background-color: rgb(47, 47, 230);
+    color: white;
+}
+
+@media(max-width:1150px) {
+    .SectionOneContact {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px
+    }
+
+    .LeftSectionOneContact {
+        width: 100%;
+    }
+
+    .LeftSectionOneContact img{
+        width: 100%;
+    }
+     .InputFormOnContact {
+        flex-direction: column;
+    }
+
+
+}
+
+@media (max-width:557px) {
+    .bodyLeftSectionOneContact {
+        padding-left: 10px;
+        padding-right: 0;
+    }
+
+    .FormOnContact textarea {
+        height: 100px;
+    }
+
+    .RightSectionOneContact {
+        padding: 0;
+    }
+}

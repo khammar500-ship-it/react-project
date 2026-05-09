@@ -1,0 +1,38 @@
+.SectionHeaderContact {
+    width: 100%;
+    background-image: url(../../../image/breadcrumb.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 300px;
+    position: relative;
+    display: flex;
+    overflow: hidden;
+}
+.SectionHeaderContact div{
+    max-width: fit-content;
+    margin: auto;
+    text-align: center;
+}
+.SectionHeaderContact img {
+    position: absolute;
+    max-height: 100%;
+    width: auto;
+}
+.img1SectionHeaderContact {
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+}
+
+.img2SectionHeaderContact {
+    top: 0;
+    right: 0;
+    box-sizing: border-box;
+}
+@media(max-width : 850px)
+{
+    .img1SectionHeaderContact,.img2SectionHeaderContact {
+        display: none;
+    }
+}

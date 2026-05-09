@@ -1,0 +1,118 @@
+.SectionThreeHomeGropCard {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.SectionThreeHome {
+    position: relative;
+}
+
+.HeadSectionThreeHome p {
+    color: blue;
+
+}
+
+.HeadSectionThreeHome {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+}
+
+.HeadSectionThreeHome div {
+    display: flex;
+}
+
+.btnHeadSectionThreeHome {
+    display: flex;
+
+}
+
+.btnHeadSectionThreeHome button {
+    height: 50px;
+    width: 80px;
+    border-radius: 20px;
+    outline: none;
+    border: none;
+}
+
+.btnIsNormal {
+
+    background-color: white;
+    color: black;
+    border: 1px solid #ccc;
+
+    cursor: pointer;
+
+}
+
+.btnIsActive {
+
+    background-color: blue;
+    color: white;
+
+
+}
+
+.HeadSectionThreeHome div p {
+    margin-top: 40px;
+}
+
+.SectionThreeHomeGropCard {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.HeadSectionThreeHome img {
+    width: 50px;
+}
+
+.SectionThreeHomeImg {
+    position: absolute;
+    bottom: 20px;
+}
+
+.SectionThreeHomeImg2 {
+    position: absolute;
+    top: 0;
+    left: 90%;
+}
+
+.SectionThreeHomeImg img {
+    width: 100px;
+}
+
+
+@media(max-width:1200px) {
+    .SectionThreeHomeGropCard {
+        justify-content: space-around;
+    }
+}
+
+@media(max-width:900px) {
+    
+
+    .SectionThreeHomeGropCard img {
+        display: none;
+    }
+
+    
+
+}
+
+@media(max-width:700px) {
+  
+    .SectionThreeHomeImg2 {
+        display: none;
+    }
+}@media(max-width:575.11px)
+{
+    .SectionThreeHomeImg{
+        display: none;
+}
+}

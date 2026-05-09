@@ -1,0 +1,77 @@
+
+.SectionFourHome{
+    background-color: rgb(216, 211, 211);
+}
+.startSectionFourHome {
+    
+   width: 100%;
+   background: linear-gradient(to bottom, rgb(255, 255, 255) 50% ,rgb(216, 211, 211) 50%);
+}
+
+.startSectionFourHomeDiv { 
+    margin-top: 80px ;
+    background-color: rgb(50, 50, 221);
+    padding: 50px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+
+}
+
+.startSectionFourHomeDiv DIV {
+    max-width: 350px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: fit-content;
+    align-items: start;
+    justify-content: center;
+}
+.startSectionFourHomeDiv button{
+    padding: 20px;
+    border-radius: 30px;
+    outline: none;
+    border: none;
+    cursor: pointer;
+}
+.EndSectionFourHome{
+    margin: 80px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+}
+.SectionFourHomeCard2{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    margin-bottom: 100px;
+    
+}
+.SectionFourHomeCard2 div{
+   max-width: 400px;
+   
+  
+}
+.EndSectionFourHome h1 {
+    padding-left: 10px;
+}
+@media (max-width :850px){
+    .startSectionFourHomeDiv{
+        width: 100%;
+        flex-direction: column;
+        gap: 30px;
+    }
+    .startSectionFourHomeDiv DIV {
+        align-items: center;
+        text-align: center;
+    }
+    .SectionFourHomeCard2{
+        flex-direction: column;
+    }
+    
+}

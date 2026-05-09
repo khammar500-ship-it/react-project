@@ -1,0 +1,38 @@
+.SectionHeaderAbout {
+    width: 100%;
+    background-image: url(../../../image/breadcrumb.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 300px;
+    position: relative;
+    display: flex;
+    overflow: hidden;
+}
+.SectionHeaderAbout div{
+    max-width: fit-content;
+    margin: auto;
+    text-align: center;
+}
+.SectionHeaderAbout img {
+    position: absolute;
+    max-height: 100%;
+    width: auto;
+}
+.img1SectionHeaderAbout {
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+}
+
+.img2SectionHeaderAbout {
+    top: 0;
+    right: 0;
+    box-sizing: border-box;
+}
+@media(max-width : 850px)
+{
+    .img1SectionHeaderAbout,.img2SectionHeaderAbout {
+        display: none;
+    }
+}
